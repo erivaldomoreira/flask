@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listar Usuários</title>
+</head>
+<body>
+    <h1>Usuários Cadastrados</h1>
+    <ul>
+        {% for usuario in usuarios%}
+            <li>
+                {{usuario[1]}} - {{usuario[2]}}
+            </li>
+        {%endfor%}
+
+    </ul>
+    
+</body>
+</html>
